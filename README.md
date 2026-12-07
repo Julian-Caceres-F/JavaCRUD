@@ -9,6 +9,7 @@ Sistema de gestión de un catálogo de películas desarrollado en Java, utilizan
 El sistema permite administrar películas mediante un menú interactivo de consola, aplicando las operaciones CRUD (Create, Read, Update y Delete).
 
 
+
 Tecnologías utilizadas:
 
 Java 26
